@@ -12,6 +12,7 @@ install: poddos poddos@.service poddos.bash
 	install poddos /usr/local/bin/
 	setcap cap_net_admin+eip /usr/local/bin/poddos
 	install --mode=644 --compare poddos@.service /etc/systemd/user/
+	install --mode=644 --compare poddos-pull@.service /etc/systemd/user/
 	install --mode=644 poddos.bash /etc/bash_completion.d/poddos
 	install --mode=644 poddos.apparmor /etc/apparmor.d/poddos
 	apparmor_parser -r /etc/apparmor.d/poddos

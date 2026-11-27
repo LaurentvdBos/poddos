@@ -1,0 +1,8 @@
+[Unit]
+Description=Poddos pull %I
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=poddos --name=%I pull
